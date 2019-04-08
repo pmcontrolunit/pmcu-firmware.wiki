@@ -34,6 +34,7 @@ It's done every hour. When a fan cleaning occurs no measurement will be done (a 
 
 | Size | Type | Name | Unit |
 | --- | --- | --- | --- |
+| 2 bytes | String | Phone Number | | 
 | ? < 60 bytes | String | NMEA GSA sentence | |
 | ? < 60 bytes | String | NMEA GGA sentence | |
 | 2 bytes | Unsigned int | Temperature | °C x10 |
